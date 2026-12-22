@@ -1,0 +1,118 @@
+<resources>
+    <string name="app_name">AI Video Studio</string>
+    <string name="app_subtitle">AI Video Studio &amp; Workflow Director</string>
+
+    <!-- Navigation -->
+    <string name="nav_studio">Studio</string>
+    <string name="nav_workflows">Workflows</string>
+    <string name="nav_projects">Projects</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Common Status Badges -->
+    <string name="status_active">Active</string>
+    <string name="status_configured">Configured</string>
+    <string name="status_not_connected">Not Connected</string>
+    <string name="status_phase_2">Phase 2</string>
+    <string name="status_phase_3">Phase 3</string>
+    <string name="status_phase_4">Phase 4</string>
+    <string name="status_phase_5">Phase 5</string>
+    <string name="status_phase_6">Phase 6</string>
+
+    <!-- Hero Banners -->
+    <string name="studio_hero_eyebrow">MODE 1 • VIDEO CREATION</string>
+    <string name="studio_hero_title">AI Video Studio</string>
+    <string name="studio_hero_desc">Phase 1 foundation ready. Plan scripts, edit timelines, mix audio, and export real MP4s across upcoming build phases.</string>
+    <string name="workflow_hero_eyebrow">MODE 2 • ORCHESTRATION</string>
+    <string name="workflow_hero_title">AI Workflow Director</string>
+    <string name="workflow_hero_desc">Design multi-tool pipelines, separate verified API connectors from manual guides, and track real execution logs.</string>
+
+    <!-- Section Headings -->
+    <string name="section_create_plan">Create &amp; Direct</string>
+    <string name="section_edit_audio">Editing &amp; Audio</string>
+    <string name="section_library_output">Library &amp; Output</string>
+    <string name="section_build_design">Build &amp; Design</string>
+    <string name="section_connect_run">Connect &amp; Monitor</string>
+    <string name="section_appearance">Appearance</string>
+    <string name="section_diagnostics">Runtime Diagnostics</string>
+    <string name="section_providers">Service &amp; Provider Status</string>
+    <string name="section_roadmap">Build Progress</string>
+
+    <!-- Projects Screen -->
+    <string name="projects_tab_videos">Videos</string>
+    <string name="projects_tab_workflows">Workflows</string>
+    <string name="projects_empty_videos_title">No video projects yet</string>
+    <string name="projects_empty_videos_desc">Project management, autosave, scripts, and storyboards will be wired in Phase 2 (local) and Phase 6 (cloud sync).</string>
+    <string name="projects_empty_workflows_title">No saved workflows yet</string>
+    <string name="projects_empty_workflows_desc">Workflow definitions, templates, and execution history will arrive in Phase 5.</string>
+
+    <!-- Settings Screen -->
+    <string name="setting_dark_theme">Dark studio theme</string>
+    <string name="setting_dark_theme_desc">Obsidian high-contrast palette built for timeline and node editing</string>
+    <string name="diag_package">Package ID</string>
+    <string name="diag_version">App Version</string>
+    <string name="diag_android_sdk">Android SDK</string>
+    <string name="diag_firebase_app">Firebase App</string>
+    <string name="diag_firebase_project">Firebase Project</string>
+    <string name="diag_app_check">App Check</string>
+    <string name="diag_ai_logic">Gemini AI Logic</string>
+    <string name="diag_firestore_id">Firestore DB Config</string>
+    <string name="diag_video_engine">Video Export Engine</string>
+    <string name="diag_refresh">Refresh</string>
+
+    <!-- Module Detail Sheet -->
+    <string name="module_sheet_close">Got it</string>
+    <string name="module_sheet_open_settings">Open Settings</string>
+    <string name="module_sheet_planned_note">Scheduled module: no placeholder actions or fake output are shown before the real engine is implemented.</string>
+    <string name="module_sheet_active_note">This module is active in Phase 1 and uses live app configuration.</string>
+    <string name="module_sheet_planned_label">Target Build Phase</string>
+    <string name="module_sheet_architecture_label">Planned Implementation</string>
+
+    <!-- Video Studio Modules -->
+    <string name="mod_new_video">Create New Video</string>
+    <string name="mod_new_video_desc">Step-by-step wizard for format, aspect ratio, audience, and style</string>
+    <string name="mod_my_projects">My Projects</string>
+    <string name="mod_my_projects_desc">Browse, rename, duplicate, and manage saved video projects</string>
+    <string name="mod_recent_projects">Recent Projects</string>
+    <string name="mod_recent_projects_desc">Resume recently edited scripts, storyboards, and timelines</string>
+    <string name="mod_ai_generator">AI Video Generator</string>
+    <string name="mod_ai_generator_desc">Gemini Director script, scene breakdown, and editing plans</string>
+    <string name="mod_manual_editor">Manual Video Editor</string>
+    <string name="mod_manual_editor_desc">Import clips, trim, split, reorder, text overlays, and preview</string>
+    <string name="mod_ai_auto_editor">AI Auto Editor</string>
+    <string name="mod_ai_auto_editor_desc">Automated scene matching, pacing, audio mix, and review</string>
+    <string name="mod_script_writer">Script Writer</string>
+    <string name="mod_script_writer_desc">Structured multi-scene narration and editing instructions</string>
+    <string name="mod_voice_studio">Voice Studio</string>
+    <string name="mod_voice_studio_desc">Text-to-speech, voice recording, music, and SFX mixing</string>
+    <string name="mod_subtitles">Subtitle Generator</string>
+    <string name="mod_subtitles_desc">Timed captions aligned to narration and scene cuts</string>
+    <string name="mod_media_library">Media Library</string>
+    <string name="mod_media_library_desc">Manage imported video, image, and audio assets safely</string>
+    <string name="mod_exports">Exported Videos</string>
+    <string name="mod_exports_desc">Rendered MP4 files playable outside the app via Media3</string>
+    <string name="mod_studio_settings">Settings</string>
+    <string name="mod_studio_settings_desc">View live diagnostics, theme, and provider readiness</string>
+
+    <!-- Workflow Director Modules -->
+    <string name="mod_new_workflow">Create New Workflow</string>
+    <string name="mod_new_workflow_desc">Describe a pipeline in plain language or start from blank nodes</string>
+    <string name="mod_my_workflows">My Workflows</string>
+    <string name="mod_my_workflows_desc">Saved definitions, versions, and duplicate/export tools</string>
+    <string name="mod_workflow_templates">Workflow Templates</string>
+    <string name="mod_workflow_templates_desc">Starter blueprints for Shorts, tutorials, and promos</string>
+    <string name="mod_connected_services">Connected Services</string>
+    <string name="mod_connected_services_desc">Verify real API connections vs manual step-by-step guides</string>
+    <string name="mod_workflow_assistant">AI Workflow Assistant</string>
+    <string name="mod_workflow_assistant_desc">Explains nodes, detects missing links, and diagnoses errors</string>
+    <string name="mod_execution_history">Execution History</string>
+    <string name="mod_execution_history_desc">Logs, intermediate outputs, durations, and run statuses</string>
+    <string name="mod_failed_workflows">Failed Workflows</string>
+    <string name="mod_failed_workflows_desc">Inspect failure causes and retry eligible steps safely</string>
+    <string name="mod_workflow_settings">Settings</string>
+    <string name="mod_workflow_settings_desc">Diagnostics, provider credentials, and theme configuration</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_studio_hero">Abstract cinematic studio timeline artwork</string>
+    <string name="cd_workflow_hero">Abstract connected workflow node diagram artwork</string>
+    <string name="cd_open_details">View module details</string>
+</resources>
